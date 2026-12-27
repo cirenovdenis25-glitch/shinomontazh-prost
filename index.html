@@ -1,100 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
 <title>Шиномонтаж ПРОСТ — Брехово</title>
+<meta name="description" content="Шиномонтаж ПРОСТ в Брехово. Шиномонтаж, балансировка, ремонт шин. Ежедневно с 10:00 до 22:00.">
 <style>
-:root{--yellow:#ffd400;--bg:#090a0c;--panel:#15171b;--muted:#aeb3bb;--line:#30343b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}
-a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 22px}
-header{position:sticky;top:0;z-index:10;background:#090a0cf2;border-bottom:1px solid #252930;backdrop-filter:blur(12px)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;font-size:23px;line-height:.95;letter-spacing:-1px}.brand span{display:block;color:var(--yellow);font-size:27px}.links{display:flex;gap:22px;color:#ddd;font-size:14px}.links a:hover{color:var(--yellow)}.navcta,.btn{background:var(--yellow);color:#111;font-weight:800;border:0;border-radius:999px;padding:14px 20px;display:inline-block;cursor:pointer}
-.hero{padding:72px 0 56px;background:radial-gradient(ellipse at 75% 30%,#3b4149 0,#171b21 30%,#090a0c 70%);overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}.eyebrow{color:var(--yellow);font-weight:800;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,76px);line-height:.92;margin:16px 0}.hero h1 span{color:var(--yellow)}.lead{font-size:20px;color:#d4d7dc;max-width:520px;line-height:1.5}.checks{display:flex;gap:20px;flex-wrap:wrap;margin:28px 0;color:#e5e7eb}.checks b{color:var(--yellow);margin-right:7px}.hero-art{min-height:340px;border-radius:28px;border:1px solid #434951;background:linear-gradient(135deg,#242a31,#090a0c 55%,#3b4148);position:relative;display:grid;place-items:center;overflow:hidden}.wheel{width:230px;height:230px;border:24px solid #111;border-radius:50%;box-shadow:0 0 0 8px #555, inset 0 0 0 9px #454b53,0 30px 60px #000;display:grid;place-items:center;background:repeating-conic-gradient(#292e35 0 8deg,#101216 8deg 16deg)}.wheel:after{content:"";width:76px;height:76px;border-radius:50%;background:radial-gradient(circle,#777 0 12%,#242930 14% 55%,#08090b 57%);border:7px solid #6b7179}.tire{position:absolute;width:135px;height:245px;border-radius:48%;border:18px solid #08090b;right:9%;bottom:-30px;transform:rotate(22deg);box-shadow:inset 0 0 0 5px #343a42,0 20px 30px #000}.art-label{position:absolute;left:22px;bottom:20px;color:var(--yellow);font-weight:900;font-size:14px;letter-spacing:2px}
-section{padding:58px 0}.section-title{font-size:34px;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 28px}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,#191c21,#101216);border:1px solid var(--line);border-radius:18px;padding:23px}.ico{font-size:30px;color:var(--yellow)}.card h3{margin:12px 0 8px}.card p{margin:0;color:var(--muted);line-height:1.5}.price-note{border:1px dashed #6b5b00;color:#f4df77;padding:15px 18px;border-radius:12px;margin-top:18px}
-.why{display:grid;grid-template-columns:1fr 1fr;gap:18px}.why .card{padding:28px}.why ul{padding:0;list-style:none;line-height:2;color:#e5e7eb}.why li:before{content:"✓";color:var(--yellow);font-weight:900;margin-right:10px}
-.booking{background:linear-gradient(130deg,#1d2229,#101216);border:1px solid #41464e;border-radius:22px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:24px}.booking p{color:var(--muted);line-height:1.5}.form{display:grid;gap:12px}.form input,.form select,.form textarea{width:100%;padding:14px 15px;border-radius:10px;border:1px solid #41464e;background:#0b0d10;color:white;font:inherit}.form button{font:inherit}
-.contacts{display:flex;gap:14px;flex-wrap:wrap}.contact{flex:1;min-width:190px;background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:15px}.contact strong{display:block;color:var(--yellow);margin-bottom:7px}
-footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}
-#notice{display:none;background:#1e2b1d;color:#d8ffd2;border:1px solid #456b3e;padding:12px;border-radius:10px}
-@media(max-width:800px){.links{display:none}.hero-grid,.booking,.why{grid-template-columns:1fr}.hero{padding:48px 0}.hero-art{min-height:260px}.services{grid-template-columns:1fr 1fr}.navcta{padding:11px 14px;font-size:13px}}
-@media(max-width:520px){.services{grid-template-columns:1fr}.brand{font-size:18px}.brand span{font-size:22px}.nav{height:66px}.section-title{font-size:28px}}
+:root{--bg:#111;--panel:#1b1b1b;--panel2:#242424;--yellow:#ffd21f;--white:#f5f5f2;--muted:#aaa;--line:#383838}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(17,17,17,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:950;letter-spacing:-1px;font-size:23px}.brand span{color:var(--yellow)}nav{display:flex;gap:25px;color:#ddd;font-size:14px}nav a:hover{color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:7px;background:var(--yellow);color:#111;font-weight:850;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.btn.outline{background:transparent;color:var(--white);border:1px solid #666}
+.hero{padding:64px 0 58px;overflow:hidden;background:radial-gradient(ellipse at 78% 45%,#353535 0,transparent 42%),linear-gradient(120deg,#151515,#101010)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:36px;min-height:440px}
+.kicker{color:var(--yellow);font-weight:850;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(44px,6.4vw,78px);line-height:.98;letter-spacing:-3px;margin:17px 0 20px;font-weight:950}h1 span{color:var(--yellow)}
+.lead{font-size:18px;color:#c5c5c5;max-width:520px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;color:#bbb;font-size:13px}.meta b{color:#fff}
+.visual{height:390px;position:relative;display:block;border-radius:12px;overflow:hidden;isolation:isolate;box-shadow:0 28px 65px #0009;animation:heroIn .9s ease both}
+.visual img{width:100%;height:100%;object-fit:cover;object-position:58% center;display:block;animation:photoDrift 18s ease-in-out infinite alternate}
+.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1115,transparent 58%),linear-gradient(0deg,#1118,transparent 38%);pointer-events:none}
+@keyframes heroIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes photoDrift{from{transform:scale(1)}to{transform:scale(1.055)}}
+.visual-tag{position:absolute;z-index:1;bottom:18px;right:18px;background:var(--yellow);color:#111;padding:13px 17px;border-radius:6px;font-weight:900;box-shadow:0 10px 30px #0008}
+section{padding:78px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}.eyebrow{color:var(--yellow);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-1.5px;margin:9px 0 0}.sub{color:var(--muted);max-width:420px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:25px;min-height:205px;transition:.2s}.service:hover{border-color:var(--yellow);transform:translateY(-3px)}
+.service-icon{width:48px;height:48px;display:grid;place-items:center;background:#332d14;color:var(--yellow);border-radius:8px;font-size:24px;margin-bottom:20px}
+.service h3{margin:0 0 8px;font-size:20px}.service p{color:var(--muted);margin:0;font-size:14px}
+.price{background:#1a1a1a}.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.price-panel{background:var(--panel2);padding:30px;border-radius:10px;border:1px solid var(--line)}
+.price-row{display:flex;justify-content:space-between;gap:15px;padding:16px 0;border-bottom:1px solid var(--line)}.price-row:last-child{border:0}.price-row span:last-child{color:var(--yellow);font-weight:800;text-align:right}
+.note{font-size:13px;color:var(--muted);margin-top:16px}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.why{padding:22px;background:#1a1a1a;border-radius:8px;border-top:3px solid var(--yellow)}.why b{display:block;font-size:17px;margin-bottom:7px}.why p{margin:0;color:var(--muted);font-size:13px}
+.booking{background:linear-gradient(120deg,#272727,#171717);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.booking-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:center}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:#111;padding:25px;border:1px solid var(--line);border-radius:10px}
+input,select{width:100%;padding:14px;background:#222;border:1px solid #444;border-radius:6px;color:#fff;font:inherit;min-width:0}input:focus,select:focus{outline:1px solid var(--yellow);border-color:var(--yellow)}
+form .full{grid-column:1/-1}form button{width:100%}.hint{font-size:12px;color:#999;margin:0}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.contact{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:8px}.contact small{display:block;color:var(--muted);margin-bottom:7px}.contact strong{font-size:18px}
+footer{padding:25px 0;border-top:1px solid var(--line);color:#888;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none}.hero-grid,.price-grid,.booking-grid{grid-template-columns:1fr}.visual{height:290px}.wheel{width:250px}.cards{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.sub{margin-top:12px}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1160px)}.nav{height:66px}.nav>.btn{padding:11px 13px;font-size:13px}.hero{padding:48px 0 35px}h1{letter-spacing:-2px}.visual{height:250px}.wheel{width:215px;border-width:17px}.cards,.contact-grid{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr 1fr}section{padding:58px 0}form{grid-template-columns:1fr;padding:17px}.meta{gap:12px}.price-panel{padding:20px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="brand" href="#top">ШИНОМОНТАЖ <span>ПРОСТ</span></a>
-  <nav class="links"><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#about">О нас</a><a href="#booking">Запись</a><a href="#contacts">Контакты</a></nav>
-  <a class="navcta" href="#booking">Записаться</a>
+<a class="brand" href="#">ПРОСТ<span>.</span></a>
+<nav><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#about">О нас</a><a href="#booking">Запись</a><a href="#contacts">Контакты</a></nav>
+<a class="btn" href="#booking">Записаться <span>↗</span></a>
 </div></header>
-<main id="top">
+<main>
 <section class="hero"><div class="wrap hero-grid">
- <div><div class="eyebrow">Брехово · Московская область</div><h1>ШИНОМОНТАЖ<br><span>ПРОСТ</span></h1>
- <p class="lead">Быстро. Качественно. Надёжно. Поможем подготовить автомобиль к дороге — без лишних сложностей.</p>
- <div class="checks"><div><b>✓</b> Внимательный подход</div><div><b>✓</b> Аккуратная работа</div><div><b>✓</b> Удобная запись</div></div>
- <a class="btn" href="#booking">Записаться на шиномонтаж →</a></div>
- <div class="hero-art" aria-label="Иллюстрация автомобильного колеса"><div class="wheel"></div><div class="tire"></div><div class="art-label">ВАШ АВТОСЕРВИС В БРЕХОВО</div></div>
+<div><div class="kicker">Брехово · Московская область</div>
+<h1>ШИНОМОНТАЖ<br><span>БЕЗ ЛИШНИХ</span><br>ХЛОПОТ.</h1>
+<p class="lead">Аккуратное обслуживание колёс, понятная стоимость и удобная запись на подходящее время.</p>
+<div class="hero-actions"><a class="btn" href="#booking">Записаться на шиномонтаж →</a><a class="btn outline" href="tel:+79851624565">Позвонить</a></div>
+<div class="meta"><span>● <b>Ежедневно</b> 10:00–22:00</span><span>● <b>Брехово</b>, МО</span></div></div>
+<div class="visual"><img src="car-hero.png" alt="Чёрный автомобиль в шиномонтажной мастерской"><div class="visual-tag">ШИНОМОНТАЖ ПРОСТ</div></div>
 </div></section>
-<section id="services"><div class="wrap"><h2 class="section-title">Наши услуги</h2><p class="sub">Основные работы по обслуживанию колёс.</p>
-<div class="services">
- <article class="card"><div class="ico">◉</div><h3>Шиномонтаж</h3><p>Снятие и установка шин, сезонная смена резины.</p></article>
- <article class="card"><div class="ico">✥</div><h3>Балансировка</h3><p>Балансировка колёс для комфортной и ровной езды.</p></article>
- <article class="card"><div class="ico">⚒</div><h3>Ремонт шин</h3><p>Осмотр и ремонт проколов и повреждений — по результатам диагностики.</p></article>
- <article class="card"><div class="ico">◌</div><h3>Подкачка колёс</h3><p>Проверка и корректировка давления в шинах.</p></article>
- <article class="card"><div class="ico">▤</div><h3>Работа с дисками</h3><p>Проверка состояния колёс и консультация по возможным работам.</p></article>
- <article class="card"><div class="ico">⌁</div><h3>Для легковых авто</h3><p>Обслуживание легковых автомобилей; детали уточняйте при записи.</p></article>
+<section id="services"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">Что мы делаем</div><h2>Услуги шиномонтажа</h2></div><p class="sub">Основные работы по обслуживанию колёс. Подскажем, что потребуется именно вашему автомобилю.</p></div>
+<div class="cards">
+<article class="service"><div class="service-icon">◉</div><h3>Шиномонтаж</h3><p>Снятие и установка шин, сезонная смена резины.</p></article>
+<article class="service"><div class="service-icon">✥</div><h3>Балансировка</h3><p>Балансировка колёс для комфортной и ровной езды.</p></article>
+<article class="service"><div class="service-icon">⌁</div><h3>Ремонт шин</h3><p>Осмотр и ремонт проколов и повреждений по результатам диагностики.</p></article>
+<article class="service"><div class="service-icon">◌</div><h3>Подкачка колёс</h3><p>Проверка и корректировка давления в шинах.</p></article>
+<article class="service"><div class="service-icon">▦</div><h3>Работа с дисками</h3><p>Проверка состояния колёс и консультация по возможным работам.</p></article>
+<article class="service"><div class="service-icon">＋</div><h3>Для легковых авто</h3><p>Обслуживание легковых автомобилей; детали уточняйте при записи.</p></article>
 </div></div></section>
-<section id="prices"><div class="wrap"><h2 class="section-title">Цены</h2><p class="sub">Стоимость зависит от диаметра колёс и объёма работ.</p><div class="price-note">Актуальный прайс уточняется у мастера. Позвоните или оставьте заявку — сориентируем по стоимости до начала работ.</div></div></section>
-<section id="about"><div class="wrap why">
- <div class="card"><h2 class="section-title">Шиномонтаж ПРОСТ</h2><p class="sub">Удобный шиномонтаж рядом с вами в Брехово.</p><p style="color:#d8dbe0;line-height:1.7">Наша задача — сделать обслуживание колёс понятным и удобным. Согласуем перечень работ и стоимость заранее.</p></div>
- <div class="card"><h2 class="section-title">Почему удобно</h2><ul><li>Запись заранее, без лишнего ожидания</li><li>Понятное согласование работ</li><li>Внимательное отношение к автомобилю</li><li>Расположение в Брехово, МО</li></ul></div>
+<section class="price" id="prices"><div class="wrap price-grid">
+<div><div class="eyebrow">Прозрачно и понятно</div><h2>Стоимость —<br>до начала работ</h2><p class="sub" style="margin-top:16px">Цена зависит от диаметра колёс и объёма работ. Сначала уточним задачу и согласуем стоимость — никаких неожиданных работ без вашего согласия.</p><a class="btn" style="margin-top:25px" href="tel:+79851624565">Уточнить стоимость</a></div>
+<div class="price-panel"><div class="price-row"><span>Шиномонтаж</span><span>Уточнить цену</span></div><div class="price-row"><span>Балансировка</span><span>Уточнить цену</span></div><div class="price-row"><span>Ремонт прокола</span><span>Уточнить цену</span></div><div class="price-row"><span>Подкачка колёс</span><span>Уточнить цену</span></div><p class="note">Актуальные цены уточняйте у мастера по телефону. Стоимость согласуем до начала работ.</p></div>
 </div></section>
-<section id="booking"><div class="wrap booking">
- <div><div class="eyebrow">Онлайн-запись</div><h2 class="section-title">Запишитесь на удобное время</h2><p>Оставьте контакт и желаемую дату и время. Заявка придёт администратору в Telegram.</p></div>
- <form class="form" id="bookform"><input required name="name" placeholder="Ваше имя"><input required name="phone" type="tel" placeholder="Номер телефона"><select name="service"><option>Шиномонтаж</option><option>Балансировка</option><option>Ремонт шины</option><option>Подкачка колёс</option><option>Другая услуга</option></select><input required name="time" type="datetime-local" aria-label="Желаемая дата и время"><button class="btn" type="submit">Отправить заявку</button><div id="notice" role="status" aria-live="polite"></div></form>
+<section id="about"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Почему ПРОСТ</div><h2>Удобно заехать.<br>Просто договориться.</h2></div><p class="sub">Наша задача — сделать обслуживание колёс понятным и удобным.</p></div>
+<div class="why-grid"><div class="why"><b>Запись заранее</b><p>Выберите удобное время, чтобы сократить ожидание.</p></div><div class="why"><b>Согласование цены</b><p>Обсуждаем перечень работ и стоимость заранее.</p></div><div class="why"><b>Аккуратная работа</b><p>Внимательно относимся к автомобилю и колёсам.</p></div><div class="why"><b>Удобное расположение</b><p>Шиномонтаж находится в Брехово, Московская область.</p></div></div></div></section>
+<section class="booking" id="booking"><div class="wrap booking-grid">
+<div><div class="eyebrow">Онлайн-запись</div><h2>Запишитесь<br>на удобное время</h2><p class="sub" style="margin-top:15px">Оставьте контакт и желаемое время. WhatsApp откроется с готовым сообщением — останется только отправить его мастеру.</p><p style="color:#bbb;margin-top:22px">Или позвоните: <a style="color:var(--yellow);font-weight:800" href="tel:+79851624565">+7 985 162-45-65</a></p></div>
+<form id="bookingForm">
+<input name="name" placeholder="Ваше имя" required>
+<input name="phone" type="tel" placeholder="Номер телефона" required>
+<select name="service"><option>Шиномонтаж</option><option>Балансировка</option><option>Ремонт шин</option><option>Подкачка колёс</option><option>Другое</option></select>
+<input name="datetime" type="datetime-local" aria-label="Желаемая дата и время" required>
+<button class="btn full" type="submit">Отправить заявку →</button>
+<p class="hint full">Нажимая кнопку, вы откроете WhatsApp для отправки заявки.</p>
+</form>
 </div></section>
-<section id="contacts"><div class="wrap"><h2 class="section-title">Контакты</h2><p class="sub">Шиномонтаж ПРОСТ · Брехово, Московская область</p><div class="contacts">
- <div class="contact"><strong>Адрес</strong>Брехово, Шиномонтаж ПРОСТ</div>
- <div class="contact"><strong>Телефон</strong><a href="tel:+79851624565">+7 (985) 162-45-65</a></div>
- <div class="contact"><strong>Режим работы</strong>Ежедневно, 10:00–22:00</div>
-</div></div></section>
+<section id="contacts"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Как нас найти</div><h2>Контакты</h2></div><p class="sub">Будем рады помочь подготовить автомобиль к дороге.</p></div>
+<div class="contact-grid"><div class="contact"><small>Адрес</small><strong>Брехово, Московская область</strong></div><div class="contact"><small>Телефон</small><strong><a href="tel:+79851624565">+7 985 162-45-65</a></strong></div><div class="contact"><small>Режим работы</small><strong>Ежедневно, 10:00–22:00</strong></div></div></div></section>
 </main>
-<footer><div class="wrap">© Шиномонтаж ПРОСТ · Брехово, Московская область. Запись отправляется администратору в Telegram. Цены уточняйте по телефону.</div></footer>
+<footer><div class="wrap foot"><span>© Шиномонтаж ПРОСТ · Брехово</span><span>Быстро. Качественно. Надёжно.</span></div></footer>
 <script>
-document.getElementById('bookform').addEventListener('submit', async function(e) {
-  e.preventDefault();
-  const form = e.currentTarget;
-  if (!form.reportValidity()) return;
-  const button = form.querySelector('button[type="submit"]');
-  const notice = document.getElementById('notice');
-  const data = new FormData(form);
-  const payload = {
-    name: String(data.get('name') || '').trim(),
-    phone: String(data.get('phone') || '').trim(),
-    service: String(data.get('service') || 'Шиномонтаж'),
-    time: String(data.get('time') || '').trim()
-  };
-  button.disabled = true;
-  button.textContent = 'Отправляем...';
-  notice.style.display = 'block';
-  notice.textContent = 'Отправляем заявку...';
-  try {
-    const response = await fetch('/api/booking', {
-      method: 'POST',
-      headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify(payload)
-    });
-    const result = await response.json().catch(() => ({}));
-    if (!response.ok) throw new Error(result.error || 'Не удалось отправить заявку');
-    notice.textContent = 'Спасибо! Ваша заявка отправлена. Мы скоро свяжемся с вами.';
-    form.reset();
-  } catch (error) {
-    notice.textContent = 'Не удалось отправить заявку. Пожалуйста, позвоните нам: +7 (985) 162-45-65.';
-  } finally {
-    button.disabled = false;
-    button.textContent = 'Отправить заявку';
-  }
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();const d=new FormData(this);
+ const msg='Здравствуйте! Хочу записаться в шиномонтаж ПРОСТ.%0AИмя: '+encodeURIComponent(d.get('name'))+
+ '%0AТелефон: '+encodeURIComponent(d.get('phone'))+
+ '%0AУслуга: '+encodeURIComponent(d.get('service'))+
+ '%0AЖелаемое время: '+encodeURIComponent(d.get('datetime'));
+ window.open('https://wa.me/79851624565?text='+msg,'_blank','noopener');
 });
 </script>
 </body></html>
